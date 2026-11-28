@@ -1,2 +1,1 @@
-# Website-Penilaian-Mahasiswa-PRAKTIKIM-RE
-INPUT NILAI
+file:///D:/Downloads/DASHBOARD%20MK%20PRAK%20RE.html
